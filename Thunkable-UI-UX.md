@@ -4,13 +4,13 @@
 ## ROOMIE's UI/UX using Thunkable
 
 
-### Example!
+### Example! (Place example on this line)
 
 
 ## What are Code Blocks? 
 
 
-### Example!
+### Example! (Place example on this line)
 
 
 # Blocks Used in ROOMIE
