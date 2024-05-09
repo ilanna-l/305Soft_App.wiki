@@ -1,7 +1,7 @@
 # 305Soft_App Wiki
-
-Hey! Welcome to the 305Soft_App wiki. This wiki is a central repository for all project-related documentation, guides, and useful resources. 
 ![err](https://github.com/ilanna-l/305Soft_App/blob/main/imgs/BACKEND%20(1).png)
+Hey! Welcome to the 305Soft_App wiki. This wiki is a central repository for all project-related documentation, guides, and useful resources. 
+
 Available user guide for ROOMIE: [check me out!](https://imdukes555.wixsite.com/roomieri/how-to)
 
 ## Table of Contents
