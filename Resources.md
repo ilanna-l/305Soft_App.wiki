@@ -4,6 +4,7 @@
 * [ROOMIE Repository ](https://github.com/ilanna-l/305Soft_App) 
 * [Firebase Realtime Database Information](https://firebase.google.com/docs/database)
 * [Firebase Cloud Functions](https://firebase.google.com/docs/functions)
+* [Thunkable Official Documentation](https://docs.thunkable.com)
 
 ### Contact us!
 
