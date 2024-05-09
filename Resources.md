@@ -1,10 +1,9 @@
 # Resources (Link Resources)
 
-* GitHub Guides
-* ROOMIE Repository 
-* Thunkd Repository 
-* Firebase Realtime Database (official website)
-* Firebase Cloud Functions
+* [GitHub Guides ](https://docs.github.com/en)
+* [ROOMIE Repository ](https://github.com/ilanna-l/305Soft_App) 
+* [Firebase Realtime Database Information](https://firebase.google.com/docs/database)
+* [Firebase Cloud Functions](https://firebase.google.com/docs/functions)
 
 ### Contact us!
 
